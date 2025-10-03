@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend</title>
+    <script type="module" src="./script.js"></script>
+    <style>
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Frontend App</h1>
+    <div class="user-profile hidden">
+      <p><strong>Name:</strong><span class="name"></span></p>
+      <p><strong>Email:</strong><span class="email"></span></p>
+    </div>
+    <form>
+      <input
+        id="name"
+        type="email"
+        name="email"
+        value="sanjayrawat@gmail.com"
+        placeholder="email"
+      />
+      <input
+        id="email"
+        type="password"
+        name="password"
+        value="sanjayvicktoria"
+        placeholder="password"
+      />
+      <button type="submit">Login</button>
+    </form>
+  </body>
+</html>
